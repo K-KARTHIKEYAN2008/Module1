@@ -18,3 +18,4 @@ print(men_stepped_on_the_moon)
 ![Output](Datatypes-String%20Literals.png)
 
 ## Result
+Thus the program is successfully executed.
