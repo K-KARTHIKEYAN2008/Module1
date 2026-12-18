@@ -30,3 +30,4 @@ print("d:", d)
 ![Output](Datatypes-Boolean%20Expression%20Evaluation.png)
 
 ## Result
+Thus the program is successfully executed.
