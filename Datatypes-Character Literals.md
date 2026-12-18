@@ -17,3 +17,4 @@ print('a')
 ![Output](Datatypes-Character%20Literals.png)
 
 ## Result
+Thus the program is successfully executed.
