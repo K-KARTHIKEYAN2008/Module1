@@ -24,3 +24,4 @@ else:
 ![Output](Conditional%20Statements%20in%20Python-Even%20or%20Odd%20Checker.png)
 
 ## Result
+Thus the program is successfully executed.
